@@ -19,14 +19,14 @@ Computer Science and AI student at the Silesian University of Technology. Intere
  
 ## Inspired by
  
-- **Media Molecule** - SDF rendering, creative design and wild architectures
-- **Casey Muratori** - writing things from scratch and caring about performance
-- **John Carmack** - game engines and relentless focus
-- **Rich Hickey** - simplicity, immutability and plain data
-- **Simon Peyton Jones** - Haskell and functional programming
-- **Guy Steele** - Scheme and growing a language from a small core
-- **Andrej Karpathy** - explaining neural networks by building them
-- **Rob Pike** - Go and keeping things simple
+- Media Molecule
+- Casey Muratori
+- John Carmack
+- Rich Hickey
+- Simon Peyton Jones
+- Guy Steele
+- Andrej Karpathy
+- Rob Pike
 
 ---
 
