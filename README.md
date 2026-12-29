@@ -1,5 +1,5 @@
-# Jakub Kijek
- 
+<img src="./banner.png" alt="Jakub Kijek" width="100%">
+
 Computer Science and AI student at the Silesian University of Technology. Interested in systems programming, formal verification, programming languages and machine learning.
  
 ## Projects
