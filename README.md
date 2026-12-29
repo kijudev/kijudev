@@ -1,6 +1,6 @@
 # Jakub Kijek
  
-Computer Science student at Politechnika Śląska. Interested in systems programming, game engines and simulations.
+Computer Science and AI student at the Silesian University of Technology. Interested in systems programming, formal verification, programming languages and machine learning.
  
 ## Projects
  
